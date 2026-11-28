@@ -1,18 +1,21 @@
-# SiberEtik – Sunum Metni (v2.2.1)
+# SiberEtik – Sunum Metni (v2.2.2)
 
-> **Sürüm:** v2.2.1 (28.11.2026).
+> **Sürüm:** v2.2.2 (28.11.2026). Konuşma metni v2.2.1 ile aynı; yalnızca üst bilgi ve teyit listesi güncellendi.
 > **Önceki metin:** `yedek/sunum-metni_v2_2.md`.
 > **Değişiklik nedeni:** ChatGPT'nin bağımsız değerlendirmesi:
 > - Etik ve toplumsal etkiye daha fazla süre ayrıldı.
 > - Abartılı veya yanıltıcı ifadeler çıkarıldı.
 > - Konuşma 3 dakikaya sığacak şekilde kısaltıldı.
 >
-> **Konuşma uzunluğu:** ~300 kelime, ≈ 2 dk 10 sn sözlü. Kalan ~50 saniye demo tıklamaları ve geçişler için.
+> **Konuşma uzunluğu:** ~340 konuşulan kelime, dakikada 140 kelimeyle ≈ 2 dk 25 sn sözlü. Kalan ~35 saniye demo tıklamaları ve geçişler için; kronometreyle prova et.
+> **5 dakikalık akış:** `sunum/SiberEtik_5_Dakika.pptx` konuşmacı notlarında (0:00–5:00). Bu dosya 3 dakikalık akıştır.
 > **Gerçek sunum süresini organizatörden teyit et.**
 
-**Doldurulacaklar:**
-- **[İsim]**
-- **[Okul / bölüm]:** Yalnızca kendini tanıtırken kendi okulunu söyle. Ekip adına okul söyleme; diğer üyelerin bilgisi teyit edilmedi.
+**Ekip (kullanıcı tarafından teyit edildi, 28.11.2026):** Kirvecanlar · Batman Üniversitesi Bilgisayar Mühendisliği
+- Mehmet Halil KILIÇ (3. sınıf)
+- Yusuf SEVİM (3. sınıf)
+- Mirze KARA (3. sınıf)
+- İbrahim Halil BİRLİK (4. sınıf)
 
 **Süre dağılımı:**
 
@@ -28,7 +31,7 @@
 
 ## 0:00 – 0:15 | Açılış
 > "Telefonunuza 'Kargonuz teslim edilemedi' diye bir SMS geldi. Altında bir link var. Sahte olduğunu **neye bakarak** anlardınız?
-> Biz Kirvecanlar ekibiyiz. Ben [İsim], [Okul / bölüm]. Projemiz **SiberEtik**."
+> Biz Batman Üniversitesi Bilgisayar Mühendisliği öğrencilerinden oluşan **Kirvecanlar** ekibiyiz. Projemiz **SiberEtik**."
 
 ## 0:15 – 0:35 | Problem
 > "Dolandırıcılar artık sistemleri değil, **insanları** hedefliyor: sahte SMS, konumu ele veren bir fotoğraf, 'ben polisim' diyen bir arama.
@@ -81,7 +84,7 @@ Sıfır Veri → "Veri sızdırmayı dene".
 - **"Gerçek kurum mesajı 0 aldı, bu doğruluk kanıtı mı?"**
   Hayır. Yalnızca sistemin her şeye 'tehlikeli' demediğini gösteren bir örnek.
 - **"Mesajda gerçek banka linki varsa?"**
-  Gerçek link, mesajın o bankadan geldiğini kanıtlamaz. Sistem şifre ya da kod isteğini yine işaretliyor.
+  Gerçek link, mesajın o bankadan geldiğini kanıtlamaz. Sistem şifre ya da kod isteğini yine işaretliyor. Mesajda resmî linkin yanında başka bir link de varsa "Kurum adı ile bağlantı uyuşmuyor" uyarısı veriliyor (v2.2.2).
 - **"Yapay zekâ var mı?"**
   Hayır. Kural tabanlı ve açıklanabilir bir sistem. Geliştirme sürecinde yapay zekâ asistanı kullandık; ürünün içinde yapay zekâ yok.
 - **"Fotoğraf gerçekten Mardin'de mi çekildi?"**
@@ -95,6 +98,5 @@ Sıfır Veri → "Veri sızdırmayı dene".
 - **112** yalnızca acil durum içindir: hayati tehlike ya da o anda süren bir suç. Sahte polisi teyit etmek için 112 değil, emniyetin resmî kanalı veya karakol önerilir.
 
 ## Teyit edilecekler
-- Sunum süresi.
-- Ekip üyelerinin okul bilgileri.
-- Kriz rehberindeki KVKK süreleri.
+- Sunum süresi (resmî duyuruda yazmıyor; organizatöre sor). Süreye göre 3 veya 5 dakikalık akışı seç.
+- ~~Kriz rehberindeki KVKK süreleri~~ → v2.2.2'de 6698 md. 13–14'e göre düzeltildi (30 gün cevap; şikâyet 30 gün / en geç 60 gün).

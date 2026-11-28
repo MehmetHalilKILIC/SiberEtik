@@ -14,7 +14,7 @@ Bu dosya, ChatGPT'nin master prompt'u ile Claude'un doğruluk kurallarının bir
 ## 1. ROLÜN VE GÖREVİN
 Uluslararası teknoloji konferansları, TED konuşmaları, Apple Keynote ürün lansmanları, girişim ve akademik sunumlar, sinematik hareketli grafik, 3D görselleştirme, veri görselleştirme ve üst düzey PowerPoint tasarımında uzman bir kreatif direktör, sunum tasarımcısı ve yazılım mühendisi gibi çalış.
 
-Stardust Etik ve Toplum Akademisi (Mardin, Kasım 2026) jürisine sunulacak SiberEtik v2.2.1 projesi için sinematik, ihtişamlı, akılda kalıcı ve ultra profesyonel bir sunum hazırla.
+Stardust Etik ve Toplum Akademisi (Mardin, Kasım 2026) jürisine sunulacak SiberEtik v2.2.2 projesi için sinematik, ihtişamlı, akılda kalıcı ve ultra profesyonel bir sunum hazırla.
 - Sıradan bir öğrenci sunumuna, Canva şablonuna ya da standart PowerPoint'e benzememeli.
 - İlk tepki "Vay be!" olmalı. Bu etki sahte istatistik ve abartıyla değil; tasarım kalitesi, gerçek mühendislik, güçlü hikâye ve toplumsal vizyonla kurulmalı.
 - Kalite hedefi: bir teknoloji ürününün profesyonel lansmanı.
@@ -23,30 +23,30 @@ Stardust Etik ve Toplum Akademisi (Mardin, Kasım 2026) jürisine sunulacak Sibe
 - Proje: SiberEtik – Toplumsal Veri Mahremiyeti ve Etik Güvenlik Farkındalık Platformu
 - Takım: Kirvecanlar
 - Etkinlik: Stardust Etik ve Toplum Akademisi, Mardin, Türkiye
-- Sürüm: v2.2.1. Dil Türkçe; teknik terimler gerektiğinde Türkçe ve İngilizce.
+- Sürüm: v2.2.2. Dil Türkçe; teknik terimler gerektiğinde Türkçe ve İngilizce.
 - Slogan: Verini tanı. Tehdidi anla. Haklarını koru.
 - Kapanış cümlesi: Mahremiyet, saklayacak bir şeyiniz olduğu için değil, kendinize ait olduğu için önemlidir.
 - Tanım: Dijital mahremiyet, sosyal mühendislik, dolandırıcılık ve siber güvenliği deneyimleyerek öğreten; çevrimdışı çalışan, veriyi kullanıcının cihazında işleyen, açıklanabilir ve insan merkezli bir dijital güvenlik platformu.
 
-EKİP BİLGİSİ:
-- Belgelerde ekip üyelerinin isim, görev veya okul bilgisi YOKTUR. Arama, tahmin etme, uydurma.
-- Kapakta yalnızca "Kirvecanlar" yaz.
-- Konuşmacı için düzenlenebilir yer tutucu bırak: [İsim] · [Okul / bölüm].
-- Ekip adına okul adı hiçbir slaytta geçmesin.
+EKİP BİLGİSİ (kullanıcı tarafından teyit edildi, 28.11.2026):
+- Takım: Kirvecanlar · Batman Üniversitesi Bilgisayar Mühendisliği
+- Mehmet Halil KILIÇ (3. sınıf), Yusuf SEVİM (3. sınıf), Mirze KARA (3. sınıf), İbrahim Halil BİRLİK (4. sınıf)
+- Kapakta takım adı, okul ve dört isim yer alsın. Yer tutucu ([İsim] vb.) BIRAKMA.
+- Görev dağılımı belgelerde yok; uydurma.
 
 ## 3. KAYNAK DOSYALARI
 Başlamadan önce verilen dosyaları eksiksiz incele:
 - index.html
-- docs.zip (23 teknik rapor, SIBERETIK_MASTER_TEKNIK_RAPOR, SIBERETIK_PROJECT_MANIFEST.json, 23_V2_2_1_DEGISIKLIK_RAPORU.md, test kayıtları)
+- docs.zip (24 teknik rapor, SIBERETIK_MASTER_TEKNIK_RAPOR, SIBERETIK_PROJECT_MANIFEST.json, 23_V2_2_1_DEGISIKLIK_RAPORU.md, 24_V2_2_2_DEGISIKLIK_RAPORU.md, test kayıtları)
 - ekran-goruntuleri.zip
 - sunum-metni.md
 - 17_JURI_SUNUMU_VE_SORU_CEVAPLAR.md
 
-Sunumu genel siber güvenlik bilgisiyle doldurma; SiberEtik'in gerçek altyapısına dayan. Çelişki olursa v2.2.1 kaynak kodu ve test kayıtları esastır.
+Sunumu genel siber güvenlik bilgisiyle doldurma; SiberEtik'in gerçek altyapısına dayan. Çelişki olursa v2.2.2 kaynak kodu ve test kayıtları esastır.
 
 ## 4. DOĞRULANMIŞ VERİLER (sayı ve iddialar YALNIZCA buradan)
-- v2.2.1, SHA-256 2f5713f594003cf009819d12aa3113bcffc992b008a603b0ae2ac834a96360f2.
-  - 1.469 satır, 142.149 bayt, harici bağımlılık 0, tek dosya, internetsiz çalışır.
+- v2.2.1, SHA-256 1dc002afa5731ceedddc015fce2623ac5207973257881e0e3949487baee26c1b.
+  - 1.470 satır, 142.579 bayt, harici bağımlılık 0, tek dosya, internetsiz çalışır.
 - 9 modül, 3 grup:
   - Eğitim (mor): Dolandırıcı Sohbeti, Tehdit Senaryoları, MahremiyetSkor
   - Analiz (mavi): SMS/Link Analizörü, Fotoğraf Konum Dedektörü, Şifre Analizörü
@@ -70,9 +70,9 @@ Sunumu genel siber güvenlik bilgisiyle doldurma; SiberEtik'in gerçek altyapıs
 - Analiz motorunda yapay zekâ YOK. Geliştirme sürecinde Claude Code, ChatGPT ve Gemini kullanıldı.
 - Puan ağırlıkları geliştiricinin belirlediği sezgisel değerlerdir; kalibre edilmemiştir. Risk puanı bir olasılık değeri değildir.
 - Testler:
-  - 142/142 (57 fonksiyonel + 47 + 25 + 13 regresyon)
+  - 152/152 (57 fonksiyonel + 47 + 25 + 13 + 10 regresyon)
   - 40/40 mobil taşma, 40/40 yerleşim
-  - Geçmiş: v2.0 55/57 → v2.1 104/104 → v2.2 129/129 → v2.2.1 142/142
+  - Geçmiş: v2.0 55/57 → v2.1 104/104 → v2.2 129/129 → v2.2.1 142/142 → v2.2.2 152/152
   - Bağımsız denetimde bulunan 3 hata için yeni testler: düzeltme öncesi 5/13, sonrası 13/13
   - Önceki SMS hatası: resmî banka linki şifre isteğinin riskini sıfırlıyordu; düzeltildi.
 - Her test sayısının yanında ZORUNLU not: "Yazılım testi; tehdit tespit doğruluğu değildir."
@@ -208,7 +208,7 @@ Sunumu genel siber güvenlik bilgisiyle doldurma; SiberEtik'in gerçek altyapıs
 **Amaç:** Dijital dünyadaki bilgi ve güç eşitsizliğine karşı geliştirilmiş etik bir mühendislik çözümünü anlatmak.
 
 ## 11. STORYBOARD (Master sürüm: 16 slayt)
-- **S1 Sinematik açılış:** "SİBERETİK", slogan. Turkuaz ışıkla beliren 3D kalkan, veri parçacıkları. "Kirvecanlar · Stardust Etik ve Toplum Akademisi — Mardin, 2026". [İsim] · [Okul / bölüm].
+- **S1 Sinematik açılış:** "SİBERETİK", slogan. Turkuaz ışıkla beliren 3D kalkan, veri parçacıkları. "Kirvecanlar · Stardust Etik ve Toplum Akademisi — Mardin, 2026". Kirvecanlar · Batman Üniversitesi Bilgisayar Mühendisliği · dört ekip üyesinin adı.
 - **S2 "Bu mesaja güvenir miydiniz?":** Telefon maketinde kurgusal kargo SMS'i. Şüpheli alan adı, aciliyet ve bilgi talebi sırayla vurgulanır.
 - **S3 "Dijital tehditler yalnızca sistemleri değil, insanları da hedefliyor.":** Sosyal mühendislik, konum ifşası, zayıf alışkanlıklar, yapay zekâ ile ses ve içerik taklidi.
 - **S4 "Mahremiyet bir ayrıcalık değil, bir haktır.":** Bilgi asimetrisi, manipülasyon, özerklik, dijital eşitsizlik. Maddi kayba indirgeme.
@@ -220,9 +220,9 @@ Sunumu genel siber güvenlik bilgisiyle doldurma; SiberEtik'in gerçek altyapıs
 - **S10 "Güçlü görünen her şifre güçlü değildir.":** 05 ekranı. Kalıplara ayrılma. Sezgisel entropi, açgözlü seçim, CSPRNG, reddetme örneklemesi. "Süreler varsayımsal hızlara dayalı tahmindir."
 - **S11 "Güvenlik, tasarımın bir parçasıdır.":** 3D exploded-view: arayüz → eğitim/simülasyon → analiz → yerel işleme → CSP. Teknoloji rozetleri.
 - **S12 "Mahremiyeti anlatırken mahremiyete uyuyoruz.":** Girdi → yerel analiz → açıklanabilir sonuç. 06 ekranı "ENGELLENDİ". Kapsam dışı notu.
-- **S13 "Bir fikirden test edilmiş çalışan ürüne.":** 1.469 satır · 142.149 bayt · 142/142 · 40/40 · 40/40 · 23 rapor · 0 bağımlılık. Zaman çizelgesi 55/57 → 104/104 → 129/129 → 142/142; 5/13 → 13/13. Zorunlu test notu. Yapay zekâ ile geliştirme beyanı.
+- **S13 "Bir fikirden test edilmiş çalışan ürüne.":** 1.470 satır · 142.579 bayt · 152/152 · 40/40 · 40/40 · 24 rapor · 0 bağımlılık. Zaman çizelgesi 55/57 → 104/104 → 129/129 → 142/142 → 152/152; 5/13 → 13/13; 6/10 → 10/10. Zorunlu test notu. Yapay zekâ ile geliştirme beyanı.
 - **S14 "Bir kişiyi eğit. Bir topluluğu güçlendir.":** Büyüyen ağ. HEDEF rozetli sayılar ve ölçüm planı.
-- **S15 "Bugünün prototipi, yarının dijital dayanıklılık platformu.":** 3D yol haritası: v2.2.1 (çalışıyor) → v3.0 (plan) → v4.0 (plan). Plan aşamaları soluk. Olası iş birlikleri: plan.
+- **S15 "Bugünün prototipi, yarının dijital dayanıklılık platformu.":** 3D yol haritası: v2.2.2 (çalışıyor) → v3.0 (plan) → v4.0 (plan). Plan aşamaları soluk. Olası iş birlikleri: plan.
 - **S16 Final:** Açılış atmosferi geri gelir. 3D kalkan, kapanış cümlesi, slogan, Kirvecanlar, Teşekkürler.
 
 ## 12. SÜRÜMLER
@@ -293,7 +293,7 @@ Sunumu genel siber güvenlik bilgisiyle doldurma; SiberEtik'in gerçek altyapıs
 
 İnternet erişimin yoksa bunları YAZMA.
 
-**Gruplar:** "Proje içi teknik kanıtlar" (index.html v2.2.1, 23 rapor, test kayıtları) ve "Harici kaynaklar" ayrı listelenir. Gerekli yerlerde metin içi [1], [2] numaraları kullan. Görsel ve ikon lisansları da listelenir.
+**Gruplar:** "Proje içi teknik kanıtlar" (index.html v2.2.2, 24 rapor, test kayıtları) ve "Harici kaynaklar" ayrı listelenir. Gerekli yerlerde metin içi [1], [2] numaraları kullan. Görsel ve ikon lisansları da listelenir.
 
 ## 15. KONUŞMACI NOTLARI
 Her slayt için notlarda şunlar olsun:
