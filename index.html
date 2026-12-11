@@ -429,7 +429,7 @@
   </div>
 
   <div class="card privacy-band">
-    <div><div class="eyebrow" style="color:var(--ok)">Sıfır veri yaklaşımı</div><h3>Bu sayfa ağ isteğiyle hiçbir veri gönderemez.</h3><p class="muted">Sayfaya gömülü güvenlik politikası (<code>connect-src 'none'</code>) dış istekleri tarayıcı düzeyinde engeller. Kapsamı ve sınırlarıyla birlikte kendin test edebilirsin.</p></div>
+    <div><div class="eyebrow" style="color:var(--ok)">Sıfır veri yaklaşımı</div><h3>Bu sayfa ağ isteğiyle hiçbir veri gönderemez.</h3><p class="muted">Sayfaya gömülü güvenlik politikası (<code>connect-src 'none'</code>) dış istekleri tarayıcı düzeyinde engeller. Aşağıdaki kontrol, dosyadaki politika metnini okur.</p></div>
     <button class="btn ghost" data-go="zero">Canlı test et &rarr;</button>
   </div>
 </section>
@@ -605,7 +605,7 @@
   <div class="card" style="margin-top:14px">
     <h3>Kendin dene</h3>
     <p class="muted">Bu düğme, kasıtlı olarak dışarıdaki bir sunucuya veri göndermeyi dener. Tarayıcı isteği engeller.</p>
-    <button class="btn" id="leakTest">Veri sızdırmayı dene</button>
+    <button class="btn" id="leakTest">Ağ politikasını kontrol et</button>
     <div class="log" id="leakLog" style="margin-top:12px">Henüz deneme yapılmadı.</div>
     <p class="muted" style="font-size:.9rem;margin-bottom:0">Daha fazla kanıt için: <code>F12</code> &rarr; <b>Network / Ağ</b> sekmesini aç, araçları kullan. Liste boş kalır.</p>
   </div>
@@ -1009,7 +1009,9 @@ function analyzeUrl(raw){
 }
 function extractUrls(text){
   const out=[], re=/\S+/g; let m;
-  while((m=re.exec(text))){
+  /* Ayırıcıyı aynı uzunlukta boşlukla değiştir, vurgu konumları korunsun. */
+  const tokens=text.replace(/[,;](?=https?:\/\/)/gi," ");
+  while((m=re.exec(tokens))){
     let tok=m[0], st=m.index;
     const lead=tok.match(/^[("'<\[«“]+/); if(lead){tok=tok.slice(lead[0].length);st+=lead[0].length;}
     tok=tok.replace(/[)"'>\]»”,;:!?.]+$/,"");
@@ -1453,12 +1455,12 @@ $("#guideList").innerHTML=G.map((g,i)=>`<details${i===0?" open":""}><summary>${e
 function countReq(){let n=0;try{n=performance.getEntriesByType("resource").filter(r=>/^https?:/.test(r.name)).length;}catch(e){}$("#reqCount").textContent=n;}
 countReq(); setInterval(countReq,1000);
 $("#leakTest").addEventListener("click",()=>{
-  const log=$("#leakLog"); log.textContent="> Test verisi dışarıdaki bir sunucuya gönderilmeye çalışılıyor...\n";
-  try{
-    fetch("https://example.com/collect",{method:"POST",body:"test=1",mode:"no-cors"})
-      .then(()=>{log.textContent+="> UYARI: İstek gitti. Bu beklenmiyordu.";})
-      .catch(err=>{log.textContent+="> ENGELLENDİ: Tarayıcı isteği gönderilmeden durdurdu.\n> Sebep: "+(err&&err.message?err.message:"güvenlik politikası (CSP)")+"\n> Sonuç: Bu sayfa ağ isteğiyle dışarıya veri gönderemez.";});
-  }catch(err){log.textContent+="> ENGELLENDİ: "+err.message;}
+  const policy=document.querySelector('meta[http-equiv="Content-Security-Policy" i]')?.content || "";
+  const rule=policy.split(";").map(s=>s.trim()).find(s=>/^connect-src\b/i.test(s));
+  $("#leakLog").textContent=(/^connect-src\s+'none'$/i.test(rule || "")
+    ? "Dosyada connect-src 'none' tanımlı."
+    : "UYARI: Bağlantıları engelleyen kural doğrulanamadı.")
+    + "\nAğ isteği yapılmadı. Tarayıcının kuralı uygulayıp uygulamadığı sınanmadı.";
 });
 
 /* =================== BAŞLAT =================== */
